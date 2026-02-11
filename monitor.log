@@ -106,3 +106,4 @@
 2026-02-11 18:08:45,537 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
 2026-02-11 18:08:46,563 [trade_ingestor] INFO: WebSocket连接成功
 2026-02-11 18:08:46,563 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 18:09:09,972 [trade_ingestor] INFO: 消息统计: 收到55000条, 交易=8083, 新币=108

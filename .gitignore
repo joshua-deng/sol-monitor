@@ -1,0 +1,5 @@
+venv/
+*.db
+monitor_data/
+*.log
+__pycache__/
