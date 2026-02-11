@@ -1,0 +1,108 @@
+2026-02-11 17:57:45,052 [monitor] INFO: Web界面启动: http://localhost:8080
+2026-02-11 17:57:45,053 [monitor] INFO: 初始化数据库...
+ * Serving Flask app 'net_inflow_monitor'
+ * Debug mode: off
+2026-02-11 17:57:45,055 [db_manager] INFO: SQLite初始化完成: trading_monitor.db
+2026-02-11 17:57:45,055 [monitor] INFO: 后台启动ClickHouse同步...
+2026-02-11 17:57:45,055 [monitor] INFO: 启动WebSocket数据接收...
+2026-02-11 17:57:45,055 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 17:57:45,058 [werkzeug] INFO: [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://172.27.104.105:8080
+2026-02-11 17:57:45,058 [werkzeug] INFO: [33mPress CTRL+C to quit[0m
+2026-02-11 17:57:45,148 [db_manager] INFO: 开始同步ClickHouse数据: 2026-02-11 17:56:36.959250 → 2026-02-11 17:57:45.148322
+2026-02-11 17:57:46,201 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 17:57:46,201 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 17:57:47,246 [db_manager] INFO:   已同步 2255 条 (2秒)
+2026-02-11 17:57:47,900 [db_manager] INFO: 同步完成: 2255条, 耗时2.8秒
+2026-02-11 17:57:47,901 [monitor] INFO: ClickHouse数据同步完成
+2026-02-11 17:57:49,085 [trade_ingestor] INFO: 新币[1]: GIGACHAD (ALYjptcBKXuf9fY6...) [] data_keys=['address', 'create_at', 'name', 'pad', 'slot', 'symbol', 'txid']
+2026-02-11 17:57:50,902 [trade_ingestor] INFO: 新币[2]: OWP (9SVUmrRpfE1xfQGe...) [] data_keys=['address', 'create_at', 'name', 'pad', 'slot', 'symbol', 'txid']
+2026-02-11 17:57:52,716 [trade_ingestor] INFO: 新币[3]:  (8hsGcHWYAgdpUZvM...) [] data_keys=['address', 'create_at', 'name', 'pad', 'slot', 'symbol', 'txid']
+2026-02-11 17:57:54,987 [trade_ingestor] INFO: 新币[4]: Aerith (2UPoLZB55c7gbfYT...) [] data_keys=['address', 'create_at', 'name', 'pad', 'slot', 'symbol', 'txid']
+2026-02-11 17:57:56,290 [trade_ingestor] INFO: 新币[5]: COOPERINU (Aor9DGBxCa1zXiTB...) [] data_keys=['address', 'create_at', 'name', 'pad', 'slot', 'symbol', 'txid']
+2026-02-11 17:58:01,566 [monitor] INFO: ALERT sv6v9b6J5omE... [PERCOLATOR] 净流入=$140 比值=3.8% 买入人数=5 未卖出=0 [组: 宽松 3%]
+2026-02-11 17:58:02,953 [trade_ingestor] INFO: 消息统计: 收到5000条, 交易=871, 新币=15
+2026-02-11 17:58:15,354 [monitor] INFO: ALERT sv6v9b6J5omE... [PERCOLATOR] 净流入=$202 比值=5.2% 买入人数=11 未卖出=0 [组: 基线 5%]
+2026-02-11 17:58:38,710 [trade_ingestor] WARNING: WebSocket断开: sent 1011 (internal error) keepalive ping timeout; no close frame received, 1秒后重连
+2026-02-11 17:58:39,712 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 17:58:40,839 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 17:58:40,840 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 17:58:46,152 [trade_ingestor] INFO: 消息统计: 收到10000条, 交易=1588, 新币=22
+2026-02-11 18:00:07,557 [trade_ingestor] WARNING: WebSocket断开: sent 1011 (internal error) keepalive ping timeout; no close frame received, 1秒后重连
+2026-02-11 18:00:08,557 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 18:00:09,679 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 18:00:09,679 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 18:00:34,146 [trade_ingestor] INFO: 消息统计: 收到15000条, 交易=2305, 新币=26
+2026-02-11 18:00:53,496 [trade_ingestor] WARNING: WebSocket断开: sent 1011 (internal error) keepalive ping timeout; no close frame received, 1秒后重连
+2026-02-11 18:00:54,497 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 18:00:55,695 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 18:00:55,695 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 18:01:24,840 [trade_ingestor] INFO: 消息统计: 收到20000条, 交易=2951, 新币=31
+2026-02-11 18:01:54,066 [trade_ingestor] WARNING: WebSocket断开: sent 1011 (internal error) keepalive ping timeout; no close frame received, 1秒后重连
+2026-02-11 18:01:55,068 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 18:01:56,244 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 18:01:56,245 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 18:02:04,219 [trade_ingestor] INFO: 消息统计: 收到25000条, 交易=3663, 新币=42
+2026-02-11 18:03:37,027 [trade_ingestor] INFO: 消息统计: 收到30000条, 交易=4478, 新币=51
+2026-02-11 18:03:44,830 [trade_ingestor] WARNING: WebSocket断开: sent 1011 (internal error) keepalive ping timeout; no close frame received, 1秒后重连
+2026-02-11 18:03:45,831 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 18:03:47,105 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 18:03:47,106 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 18:04:14,284 [trade_ingestor] INFO: 消息统计: 收到35000条, 交易=5171, 新币=61
+2026-02-11 18:04:45,429 [trade_ingestor] INFO: 消息统计: 收到40000条, 交易=5823, 新币=69
+2026-02-11 18:05:12,181 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:12] "GET / HTTP/1.1" 200 -
+2026-02-11 18:05:13,001 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:13] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:13,966 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-11 18:05:15,183 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:15] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:16,761 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:16] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:18,907 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:18] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:20,453 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:20] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:22,586 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:22] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:24,157 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:24] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:26,552 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:26] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:28,286 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:28] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:30,292 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:30] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:30,432 [trade_ingestor] WARNING: WebSocket断开: sent 1011 (internal error) keepalive ping timeout; no close frame received, 1秒后重连
+2026-02-11 18:05:31,433 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 18:05:32,644 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 18:05:32,645 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 18:05:33,100 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:33] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:34,051 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:34] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:35,665 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:35] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:37,852 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:37] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:39,435 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:39] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:43,837 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:43] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:45,349 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:45] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:46,322 [trade_ingestor] INFO: 消息统计: 收到45000条, 交易=6536, 新币=82
+2026-02-11 18:05:47,578 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:47] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:49,164 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:49] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:51,981 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:51] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:52,850 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:52] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:54,942 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:54] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:56,489 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:56] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:05:58,749 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:05:58] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:00,232 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:00] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:03,270 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:03] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:03,991 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:03] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:08,111 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:08] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:09,647 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:09] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:12,924 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:12] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:13,448 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:13] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:17,834 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:17] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:19,469 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:19] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:21,695 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:21] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:24,796 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:24] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:26,021 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:06:26] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:06:47,798 [trade_ingestor] WARNING: WebSocket断开: sent 1011 (internal error) keepalive ping timeout; no close frame received, 1秒后重连
+2026-02-11 18:06:48,799 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 18:06:49,999 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 18:06:50,000 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all
+2026-02-11 18:07:01,991 [trade_ingestor] INFO: 消息统计: 收到50000条, 交易=7223, 新币=98
+2026-02-11 18:07:21,792 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:07:21] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:08:21,894 [werkzeug] INFO: 127.0.0.1 - - [11/Feb/2026 18:08:21] "GET /api/state HTTP/1.1" 200 -
+2026-02-11 18:08:44,536 [trade_ingestor] WARNING: WebSocket断开: sent 1011 (internal error) keepalive ping timeout; no close frame received, 1秒后重连
+2026-02-11 18:08:45,537 [trade_ingestor] INFO: 正在连接WebSocket: wss://ws.1keeper.com/wsf?uid=A6rU2sL8XfP4Zt75
+2026-02-11 18:08:46,563 [trade_ingestor] INFO: WebSocket连接成功
+2026-02-11 18:08:46,563 [trade_ingestor] INFO: 已订阅 j:newtoken-all + j:trades-all

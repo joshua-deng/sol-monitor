@@ -1,0 +1,3 @@
+id,time,timestamp,mint,symbol,name,net_inflow,net_inflow_mcap_ratio,mcap,price,buy_count,sell_count,buy_user_count,sell_user_count,buy_volume,sell_volume,buy_no_sell_count,buy_no_sell_amount,buy_no_sell_ratio,repeat_buyer_count,avg_buy_amount,anomaly_count,anomaly_ratio,new_user_count,new_user_ratio,high_freq_count,data_source,macd_confirmed,macd_kline_count,low_freq_count
+,17:58:01,1770803881.5585055,sv6v9b6J5omEcc5BxGtwx4yDuNzzg3hPP9c1Y85pump,PERCOLATOR,DripPercolator,139.51,3.798,3673.04,3.6730422031e-06,5,0,5,0,139.51,0.0,0,0,0,0,0,0,0,0,0,0,none,False,1,0
+,17:58:15,1770803895.344349,sv6v9b6J5omEcc5BxGtwx4yDuNzzg3hPP9c1Y85pump,PERCOLATOR,DripPercolator,201.96,5.191,3890.24,3.8902412446e-06,12,0,11,0,201.96,0.0,0,0,0,0,0,0,0,0,0,0,none,False,1,0
